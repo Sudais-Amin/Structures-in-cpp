@@ -1,0 +1,55 @@
+#include<iostream>
+using namespace std;
+
+struct students{
+	int age;
+	string name;
+	string dept;
+	int sem;
+	
+};
+
+
+int main(){
+	int n;
+	cout<<"Enter the No. of Students : "; cin>>n;
+	
+	students st[n];
+	
+for(int i=0 ; i<n ; i++)
+{
+	cout<<"Enter the AGE of "<<i+1<<" Student : ";
+	cin>>st[i].age;
+}	
+
+for(int i=0 ; i<n ; i++)
+{
+	cout<<"Enter the NAME of "<<i+1<<"  Student : ";
+	cin.ignore();
+	getline(cin,st[i].name);
+}
+
+for(int i=0 ; i<n ; i++)
+{
+	cout<<"Enter the Department of "<<i+1<<"  Student : ";
+	cin.ignore();
+	getline(cin,st[i].dept);
+}
+
+for(int i=0 ; i<n ; i++)
+{
+	cout<<"Enter the Semester of "<<i+1<<" Student : ";
+	cin>>st[i].sem;
+}
+
+for(int i=0 ; i<n ; i++)
+{
+	cout<<"Name of Student "<<i+1<<"  is : "<<st[i].name<<endl;
+	cout<<"Age of Student "<<i+1<<"  is : "<<st[i].age<<endl;
+	cout<<"Semster of Student "<<i+1<<"  is : "<<st[i].sem<<endl;
+	cout<<"Department of Student "<<i+1<<"  is : "<<st[i].dept<<endl;
+	
+	cout<<endl<<endl<<endl;
+}
+
+}
